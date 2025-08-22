@@ -22,9 +22,9 @@ Explore user functionalities with VADER heuristics to discover if software is pe
 - Explored Check Balance feature and got question number 4  
 
 ### Defects
-1. BG002  
-2. BG003  
-3. BG004  
+1. [BG002](https://github.com/leofidelis11/financial-control-api/issues/7)  
+2. [BG003](https://github.com/leofidelis11/financial-control-api/issues/8)  
+3. [BG004](https://github.com/leofidelis11/financial-control-api/issues/9)  
 
 ### Questions
 1. Noticed that 500 status code is not present in documentation. There is no endpoint that register this status. What happens if there is a server error?  
@@ -52,7 +52,7 @@ Explore transaction functionalities with VADER heuristics to discover if softwar
 - After explore GET method for all transactions of a specific user and filter transactions got question number 2  
 
 ### Defects
-1. BG005  
+1. [BG005](https://github.com/leofidelis11/financial-control-api/issues/10)  
 
 ### Questions
 1. For all transaction endpoints, there is two attributes in response: datetime and createdAt. Datetime is set manually by user and createdAt is set automatically by the system. Shouldn’t it be only one attribute and set automatically?  
